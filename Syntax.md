@@ -7,12 +7,12 @@ In MCS, line breaks (new lines or `\n`) are very important as they help to separ
 If you wanted to create a basic function which would print "hello world". You would do:
 ```javascript
 function hello {
-    say("hello world")
+    say hello world
 }
 ```
 On the other hand, doing this:
 ```javascript
-function hello { say("hello world") }
+function hello { say hello world }
 ```
 would not compile correctly. New lines are very important and are required for your scripts to compile correctly.
 
