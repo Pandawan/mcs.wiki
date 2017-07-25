@@ -32,6 +32,9 @@ var myVar = SomeVariable
 
 // Reference that variable
 say $myVar 
+
+// Will compile to
+say SomeVariable
 ```
 This allows for nested variable creation and reduces the amount to type for similar commands.
 ```javascript
@@ -40,4 +43,8 @@ var myMessage = {"text": "Calling selector $selector"}
 
 tellraw $selector $myMessage
 tellraw $selector {"text": "Another message"}
+
+// Will compile to
+tellraw @a[score_myScore=10] {"text": "Calling selector @a[score_myScore=10]"}
+tellraw @a[score_myScore=10] {"text": "Another message"}
 ```
