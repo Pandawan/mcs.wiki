@@ -10,6 +10,6 @@ tellraw @a {"text":"HelloWorld"}
 var message = HelloWorld
 var tellrawMsg = {"text":"$message"}
 
-tellraw @a tellrawMsg
+tellraw @a $tellrawMsg
 
 ```
