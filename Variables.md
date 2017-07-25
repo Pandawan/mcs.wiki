@@ -24,15 +24,15 @@ $myVar = Hello
 ```
 
 # Using a variable
-When compiling, `mcs` will convert any references to a variable into its value. For example:
+When compiling, MCS will convert any references to a variable into its value. For example:
 ```javascript
-var myVar = SomeVariable
+var myVar = My Variable
 
 // Reference that variable
 say $myVar 
 
 // Will compile to
-say SomeVariable
+say My Variable
 ```
 This allows for nested variable creation and reduces the amount to type for similar commands.
 ```javascript
@@ -48,7 +48,7 @@ tellraw @a[score_myScore=10] {"text": "Another message"}
 ```
 
 # Info
-Variables can be declared and modified at the root of your mcs file or inside a function or other code block.
+Variables can be declared and modified at the root of your `mcs` file or inside a function or other code block.
 ```javascript
 // Valid
 var greet = Hello, how are you
