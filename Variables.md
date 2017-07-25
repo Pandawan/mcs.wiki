@@ -1,8 +1,6 @@
 # Introduction
 Variables can hold any value of any type. They also work similarly to bash variables. You declare them like you would in javascript, but using them requires the `$` prefix.
 
-**Note: as of 0.1.0, variables do not support spaces, support should come soon**
-
 # Declaring a variable
 To declare (or create) a variable, you use the keyword `var`.
 ```javascript
@@ -47,4 +45,16 @@ tellraw $selector {"text": "Another message"}
 // Will compile to
 tellraw @a[score_myScore=10] {"text": "Calling selector @a[score_myScore=10]"}
 tellraw @a[score_myScore=10] {"text": "Another message"}
+```
+
+# Info
+Variables can be declared and modified at the root of your mcs file or inside a function or other code block.
+```javascript
+// Valid
+var greet = Hello, how are you
+$greet = Hi, how are you
+
+function hello {
+    say $greet
+}
 ```
