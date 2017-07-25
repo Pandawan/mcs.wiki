@@ -24,11 +24,11 @@ $myVar = Hello
 ```
 
 # Using a variable
-When compiling, MCS will convert any references to a variable into its value. For example:
+When compiling, `mcs` will convert any references of a variable into its value. For example:
 ```javascript
 var myVar = My Variable
 
-// Reference that variable
+// Use the variable
 say $myVar 
 
 // Will compile to
