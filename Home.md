@@ -6,3 +6,5 @@ This wiki has been updated to version `0.1.0`
 - [Variables](https://github.com/PandawanFr/mcs/wiki/Variables)
 - [Execute](https://github.com/PandawanFr/mcs/wiki/Execute)
 - [Calling Minecraft Commands](https://github.com/PandawanFr/mcs/wiki/Calling-Minecraft-Commands)
+
+Note: In the docs, `mcs` is used to talk about the compiler, while MCS is used to talk about the language.
