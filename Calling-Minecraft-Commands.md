@@ -1,19 +1,15 @@
-**This is subject to change as this feature is not yet available!**
-
 # Introduction
-To call Minecraft commands such as `say`, `tellraw` or `testfor`, MCS formats those into JavaScript-like functions. Most commands which are available on [this page](http://minecraft.gamepedia.com/Commands) will work using the following format.
+To call Minecraft commands such as `say`, `tellraw` or `testfor`, you can simply write them as you would in a normal mcfunction file (don't include the `/`). You can include variables anywhere in them, they will be converted when compiled.
 
-# Format
+# Example
 ```javascript
-[command name]([parameters])
-```
-Parameters are separated by commas (`,`) and their order is the same as the original command.
+// Regular command
+tellraw @a {"text":"HelloWorld"}
 
-# Examples
-```javascript
-// say Hello World
-say("Hello World")
+// With variables
+var message = HelloWorld
+var tellrawMsg = {"text":"$message"}
 
-// tellraw @a[score_hello=1] {"text": "Hello World"}
-tellraw(@a[score_hello=1], {"text": "Hello World"})
+tellraw @a tellrawMsg
+
 ```
