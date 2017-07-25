@@ -30,7 +30,7 @@ In MCS, comments can be formed using `//` or `#` at the start of a line. This on
 
 
 # Scope
-In MCS, the scope of variables and functions is not dynamic. Variables and functions are only available if they were declared before it is called. Furthermore, they will only be available if they are in the same block, or parent block.
+In MCS, the scope of variables and functions is not dynamic. Variables and functions are only available if they were declared before being called. Furthermore, they will only be available if they are in the same block, or parent block.
 ```javascript
 // Incorrect block scope
 function notInSameBlock {
