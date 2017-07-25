@@ -19,13 +19,14 @@ would not compile correctly. New lines are very important and are required for y
 **When using the `mcs` compiler, make sure that new lines are represented as `\n` or `\r\n`** 
 
 # Comments
-In MCS, comments can be formed using `//` or `#` at the start of a line. This only affects the start of a line because you might want to use those in your commands.
-```javascript
-// This is a comment
-```
+In MCS, comments can be formed using `//` or `#` at the start of a line. This only affects the start of a line because you might want to use those in your commands. Comments formed with `//` will not appear in the compiled function, while comments formed with `#` will.
 ```shell
-# This is also a comment
+# This is a function comment
 ```
+```javascript
+// This is an mcs comment
+```
+
 
 
 # Scope
