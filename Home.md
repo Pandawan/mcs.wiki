@@ -1,4 +1,4 @@
-This wiki has been updated to version `0.1.0`
+This wiki has been updated to version `1.0.0`
 
 # Getting Started
 - [Syntax](https://github.com/PandawanFr/mcs/wiki/Syntax)
