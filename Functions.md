@@ -1,5 +1,5 @@
 # Introduction
-Functions are the most important parts, they are the ones who will contain all of your commands and logic. Functions work very similarly to JavaScript, except they do not contain parameters. They also help mcs decide what files to create, a function named `myFunction` would result in a file `myFunction.mcfunction`. 
+Functions are the most important feature of MCS, they are the ones who will contain all of your commands and logic. Functions work very similarly to JavaScript, except they do not contain parameters. They also help MCS decide what files to create; a function named `myFunction` would result in a file `myFunction.mcfunction`. 
 
 **Parameter support might come in a future version**
 
