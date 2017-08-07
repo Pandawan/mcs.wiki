@@ -1,76 +1,85 @@
 # Introduction
-The MCS syntax is very similar to JavaScript, although it does contain a few quirks which might need some getting used to.
+Minecraft Script's syntax is a mix between JavaScript and normal functions.
 
-# New Lines
-In MCS, line breaks (new lines or `\n`) are very important as they help to separate statements. 
+# Minecraft Commands
+The whole point of Minecraft Script is to add extra features that don't get in the way of writing basic Minecraft functions, therefore, writing commands is just as easy as writing them in Minecraft.
 
-If you wanted to create a basic function which would print "hello world". You would do:
 ```javascript
-function hello {
-    say hello world
-}
-```
-On the other hand, doing this:
-```javascript
-function hello { say hello world }
-```
-would not compile correctly. New lines are very important and are required for your scripts to compile correctly.
+// Simply write a command like you would in functions, just don't forget the semicolon
+gamerule doDaylightCycle false;
 
-**When using the `mcs` compiler, make sure that new lines are represented as `\n` or `\r\n`** 
+say hi;
 
-# Comments
-In MCS, comments can be formed using `//` or `#` at the start of a line. This only affects the start of a line because you might want to use those in your commands. Comments formed with `//` will not appear in the compiled function, while comments formed with `#` will.
-```shell
-# This is a function comment
-```
-```javascript
-// This is an mcs comment
+tellraw @a[score_min=5] {"text":"Something"};
 ```
 
-
-
-# Scope
-In MCS, the scope of variables and functions is not dynamic. Variables and functions are only available if they were declared before being called. Furthermore, they will only be available if they are in the same block, or parent block.
-```javascript
-// Incorrect block scope
-function notInSameBlock {
-    execute @a ~ ~ ~ {
-        var hi = Hi
-    }
-    // This will throw an error variable not found
-    $hi = 10
-
-    // This will just print "$hi" 
-    say $hi
-}
-
-// Incorrect declaration
-function notDeclared {
-    execute @a ~ ~ ~ {
-        // This will throw an error variable not found
-        $hi = 10
-
-        var hi = 10
-    }
-}
-
-// Correct
-function hello {
-    execute @a ~ ~ ~ {
-        // Declare the variable
-        var hello = Hello World
-
-        // Use it
-        $hello = 10
-        say $hello
-    }
-}
-```
 
 # Semicolons
-In most programming languages, statements end with a semicolon `;`. In MCS semicolons aren't needed, though you can still use them if you want, they will simply get removed when compiling. 
+In many languages, statements end with a period (`.`), similarly in Minecraft Script, every statement has to end with a semicolon (`;`). The last statement in a [block](#blocks) does not require a semicolon, though it is recommended to use them whenever possible.
+
+Thanks to semicolons, you can put more than one statement on a line.
+
+Example:
 ```javascript
-function hello {
-    var hello = 10;
-}
+// A normal statement
+say hello world;
+
+// Two statements on the same lines
+say hi; say another statement;
+```
+
+# Blocks
+A Block (or Code Block) is a group of statements which are delimited by curly brackets (`{` and `}`). Blocks also serve the purpose of creating the [scope](#scope).
+
+Example:
+```javascript
+// This is a function block
+function myFunction {
+
+	// This is an execute block
+	execute @a ~ ~ ~ {
+
+		// A command inside the execute block
+		say Hey, I'm a command!;
+
+	};
+
+};
+```
+Notice that even blocks need a semicolon at the end.
+
+# Scope
+The Scope is how `mcs` is able to know which variable, macro... you are using. The scope is static, meaning that you can only use variables that were declared in the same block or parent block.
+
+It is easier to understand through examples so check those out:
+```javascript
+// This variable isn't declared inside any block, it will therefore be accessible anywhere
+var $globalVar = 5;
+
+function myFunction {
+
+	// This function will only be accessible inside myFunction or its children blocks
+	var $functionVar = true;
+
+	if ($functionVar) {
+
+		// This is valid
+		$functionVar = false;
+
+		// This is also valid
+		$globalVar = 5;
+
+		// Declaring a variable inside the if block
+		var $anotherVar = "something";
+
+	};
+
+	// This is not valid as this is outside of the if block
+	say $anotherVar;
+
+};
+
+// This is not valid, $functionVar was declared inside myFunction, you can't access it outside
+$functionVar = false;
+
 ```

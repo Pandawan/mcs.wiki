@@ -1,6 +1,10 @@
-### Getting Started
+# Getting Started
+- [Overview](https://github.com/PandawanFr/mcs/wiki/Overview)
 - [Syntax](https://github.com/PandawanFr/mcs/wiki/Syntax)
 - [Functions](https://github.com/PandawanFr/mcs/wiki/Functions)
 - [Variables](https://github.com/PandawanFr/mcs/wiki/Variables)
-- [Execute](https://github.com/PandawanFr/mcs/wiki/Execute)
-- [Calling Minecraft Commands](https://github.com/PandawanFr/mcs/wiki/Calling-Minecraft-Commands)
+- [If, Else If and Else](https://github.com/PandawanFr/mcs/wiki/If-Else-If-Else)
+- [For and Foreach](https://github.com/PandawanFr/mcs/wiki/For-Foreach)
+- [Macros](https://github.com/PandawanFr/mcs/wiki/Macros)
+- [Evaluation Blocks](https://github.com/PandawanFr/mcs/wiki/Evaluation-Blocks)
+- [Namespace and Groups](https://github.com/PandawanFr/mcs/wiki/Namespace-Groups)
