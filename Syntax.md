@@ -12,7 +12,7 @@ say hi;
 
 tellraw @a[score_min=5] {"text":"Something"};
 ```
-
+**Note: Never use a slash (`/`) when using a command. This will confuse the compiler.**
 
 # Semicolons
 In many languages, statements end with a period (`.`), similarly in Minecraft Script, every statement has to end with a semicolon (`;`). The last statement in a [block](#blocks) does not require a semicolon, though it is recommended to use them whenever possible.
