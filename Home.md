@@ -1,4 +1,4 @@
-This wiki has been updated to `mcs` version `2.0.1`.
+This wiki has been updated to `mcs` version `2.1.1`.
 
 You can read the documentation for a better understanding (*Recommended*) or check out the [syntax file](https://github.com/PandawanFr/mcs/blob/master/test/new_syntax.mcs) for a quick tutorial of every feature.
 
