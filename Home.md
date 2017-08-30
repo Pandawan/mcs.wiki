@@ -5,6 +5,7 @@ You can read the documentation for a better understanding (*Recommended*) or che
 # Getting Started
 - [Overview](https://github.com/PandawanFr/mcs/wiki/Overview)
 - [Syntax](https://github.com/PandawanFr/mcs/wiki/Syntax)
+- [Math](https://github.com/PandawanFr/mcs/wiki/Math)
 - [Functions](https://github.com/PandawanFr/mcs/wiki/Functions)
 - [Variables](https://github.com/PandawanFr/mcs/wiki/Variables)
 - [If, Else If and Else](https://github.com/PandawanFr/mcs/wiki/If,-Else-If,-and-Else)
