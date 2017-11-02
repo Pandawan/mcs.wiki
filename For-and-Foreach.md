@@ -14,7 +14,7 @@ say 4;
 say 5;
 
 // You can do this
-// Create a var $i with value 0; Continue looping as long as $i is under 5; increment $i by 1
+// Create a var $i with value 0; Continue looping as long as $i is under 6; increment $i by 1
 for (var $i = 0; $i < 6; $i = $i + 1) {
 	say $i;
 };
